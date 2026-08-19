@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T05:42:00Z",
+  "_captured_run_id": "r_db2c366ac9384383943bd8a11245704b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.geneList (5 rows, 1 columns).",
+    "NOTE: geneLength =        5",
+    "NOTE: Wrote work.emptyList (0 rows, 1 columns).",
+    "NOTE: emptyCount =        0"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

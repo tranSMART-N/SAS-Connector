@@ -1,0 +1,9 @@
+                                 tm_listSearchTerms: with and without a category filter
+
+ KEYWORD_TERM  RANK  DATA_CATEGORY       query_variant
+BRCA1             1  GENE           category=gene
+BRCA2             2  GENE           category=gene
+BRCA1             1  GENE           no category filter
+BRCA2             2  GENE           no category filter
+BREAST_CANCER     3  DISEASE        no category filter
+

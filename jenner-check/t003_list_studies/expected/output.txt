@@ -1,0 +1,7 @@
+                              tm_listStudies: study/concept-path list from the i2b2 query
+
+STUDYCODE      CONCEPT_PATH
+GSE1000    \Public\GSE1000\
+GSE2048    \Public\GSE2048\
+GSE3391    \Public\GSE3391\
+

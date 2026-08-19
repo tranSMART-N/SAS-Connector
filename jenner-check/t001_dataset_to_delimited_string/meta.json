@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dataset_to_delimited_string",
+  "source_file": "tranSMARTSASConnector.sas",
+  "source_blob_sha": "e1a507ae3ca0711274c9516d3afc2a1ce563b144",
+  "source_commit": "5ee66580a1b90615b4a1ee744ec7e4c1d400999a",
+  "notes": "tm_datasetToDelimitedString (lines 806-852) copied byte-identical -- pure utility macro with no external dependency. Caller builds a mock STUDYCODE data set (matching the shape the connector's own macros pass to it) and exercises the distinct+custom-delimiter path used throughout the library to build Oracle IN(...) clauses."
+}

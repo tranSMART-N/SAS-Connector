@@ -1,0 +1,6 @@
+                            tm_getClinicalData: pivoted clinical facts, one row per patient
+
+PATIENT_NUM  SUBJECT_ID  TRIAL_NAME  _NAME_  DEMOGRAPHICS  VITALS
+       1001  SUBJ-01     GSE1000     VALUE   45            120
+       1002  SUBJ-02     GSE1000     VALUE   52            135
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_list_studies",
+  "source_file": "tranSMARTSASConnector.sas",
+  "source_blob_sha": "e1a507ae3ca0711274c9516d3afc2a1ce563b144",
+  "source_commit": "5ee66580a1b90615b4a1ee744ec7e4c1d400999a",
+  "notes": "tm_listStudies (lines 6-36) copied byte-identical, run with gex=false (its always-exercised base path). Its %tm_query dependency (the macro that issues 'CONNECT TO ORACLE(...)') is mocked with a local caller returning sample STUDYCODE/CONCEPT_PATH rows shaped like the real i2b2 query result, so the macro's SQL-string assembly (SUBSTR/REGEXP_INSTR concept-path truncation, wildcard search) runs unmodified. Note: the gex=true branch of this macro currently hits a Jenner engine bug (wrong %IF branch taken immediately after a PROC SQL SELECT INTO inside the same macro) -- tracked separately, not part of this PR."
+}

@@ -1,0 +1,96 @@
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: Option OBS changed to 100.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+TM running SQL (mocked): (SELECT DISTINCT skt.keyword_Term, skt.rank, sk.data_category FROM SEARCH_KEYWORD_TERM skt join SEARCHAPP.search_keyword sk on skt.search_keyword_id = sk.search_keyword_id WHERE skt.keyword_Term LIKE('BR%'))
+SELECT DISTINCT skt.keyword_Term, skt.rank, sk.data_category FROM SEARCH_KEYWORD_TERM skt join SEARCHAPP.search_keyword sk on skt.search_keyword_id = sk.search_keyword_id WHERE skt.keyword_Term LIKE('BR%')
+NOTE: DATA work.terms_full
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.terms_full (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: DATA work.terms_all
+
+
+NOTE: Read 3 rows from work.terms_full.
+NOTE: Wrote work.terms_all (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+TM running SQL (mocked): (SELECT DISTINCT skt.keyword_Term, skt.rank, sk.data_category FROM SEARCH_KEYWORD_TERM skt join SEARCHAPP.search_keyword sk on skt.search_keyword_id = sk.search_keyword_id WHERE skt.keyword_Term LIKE('BR%') AND sk.data_Category = 'GENE')
+SELECT DISTINCT skt.keyword_Term, skt.rank, sk.data_category FROM SEARCH_KEYWORD_TERM skt join SEARCHAPP.search_keyword sk on skt.search_keyword_id = sk.search_keyword_id WHERE skt.keyword_Term LIKE('BR%') AND sk.data_Category = 'GENE'
+NOTE: DATA work.terms_full
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.terms_full (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: DATA work.terms_gene
+
+
+NOTE: Read 2 rows from work.terms_full.
+NOTE: Wrote work.terms_gene (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: DATA work.terms_all
+
+
+NOTE: Read 3 rows from work.terms_all.
+NOTE: Wrote work.terms_all (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: DATA work.terms_gene
+
+
+NOTE: Read 2 rows from work.terms_gene.
+NOTE: Wrote work.terms_gene (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: DATA work.combined
+
+
+NOTE: Read 3 rows from work.terms_all.
+NOTE: Read 2 rows from work.terms_gene.
+NOTE: Wrote work.combined (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: PROC SORT data=work.combined
+
+NOTE: Read 5 rows from work.combined.
+NOTE: Wrote work.combined (5 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: Macro 'TM_QUERY' stored to './.jenner_macros/TM_QUERY.json'.
+NOTE: Macro 'TM_LISTSEARCHTERMS' stored to './.jenner_macros/TM_LISTSEARCHTERMS.json'.
+NOTE: PROC PRINT data=work.combined
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
