@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T05:40:00Z",
+  "_captured_run_id": "r_3c3f47f252fa495e9f4cfe5cb84c64db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.studylist (6 rows, 1 columns).",
+    "NOTE: Macro variable CSS = GSE1000, GSE2048, GSE3391, GSE4712",
+    "NOTE: distinct study code list = GSE1000, GSE2048, GSE3391, GSE4712",
+    "NOTE: Wrote work.check (1 rows, 1 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

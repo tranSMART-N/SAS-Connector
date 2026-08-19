@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_get_clinical_data",
+  "source_file": "tranSMARTSASConnector.sas",
+  "source_blob_sha": "e1a507ae3ca0711274c9516d3afc2a1ce563b144",
+  "source_commit": "5ee66580a1b90615b4a1ee744ec7e4c1d400999a",
+  "notes": "tm_getClinicalData (lines 169-228) copied byte-identical, run with pivot=true, prePivotTrim=true, trimLength=2. Its %tm_query dependency is mocked with a local caller returning sample per-patient clinical fact rows with realistic nested CONCEPT_PATH values. Exercises the macro's two-pass prxchange regex trimming of CONCEPT_PATH and the PROC SORT + PROC TRANSPOSE pivot into one row per patient -- the richest data-shaping logic in the file. Note: the macro's %if ccCount=0 guard around the CONCEPT_CD IN(...) clause hits the same Jenner engine bug as t003's gex=true path (tracked in EastAgile/jenner-language, not part of this PR) -- the WHERE clause text it builds is not the one the mock actually filters on, since the mock returns fixed rows regardless of the SQL text, so this does not affect the pivot/regex logic under test."
+}

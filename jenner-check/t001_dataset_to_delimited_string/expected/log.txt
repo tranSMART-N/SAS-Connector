@@ -1,0 +1,31 @@
+NOTE: Macro 'TM_DATASETTODELIMITEDSTRING' stored to './.jenner_macros/TM_DATASETTODELIMITEDSTRING.json'.
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.studylist
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote work.studylist (6 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_DATASETTODELIMITEDSTRING' stored to './.jenner_macros/TM_DATASETTODELIMITEDSTRING.json'.
+NOTE: Macro 'TM_DATASETTODELIMITEDSTRING' stored to './.jenner_macros/TM_DATASETTODELIMITEDSTRING.json'.
+NOTE: Macro 'TM_DATASETTODELIMITEDSTRING' stored to './.jenner_macros/TM_DATASETTODELIMITEDSTRING.json'.
+NOTE: PROC SQL 
+
+NOTE: Macro variable CSS = GSE1000, GSE2048, GSE3391, GSE4712
+NOTE: PROC SQL statement used.
+NOTE: Macro 'TM_DATASETTODELIMITEDSTRING' stored to './.jenner_macros/TM_DATASETTODELIMITEDSTRING.json'.
+NOTE: distinct study code list = GSE1000, GSE2048, GSE3391, GSE4712
+NOTE: DATA work.check
+
+
+NOTE: Wrote work.check (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Macro 'TM_DATASETTODELIMITEDSTRING' stored to './.jenner_macros/TM_DATASETTODELIMITEDSTRING.json'.
+NOTE: PROC PRINT data=work.check
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables

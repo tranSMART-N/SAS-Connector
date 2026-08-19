@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_list_search_terms",
+  "source_file": "tranSMARTSASConnector.sas",
+  "source_blob_sha": "e1a507ae3ca0711274c9516d3afc2a1ce563b144",
+  "source_commit": "5ee66580a1b90615b4a1ee744ec7e4c1d400999a",
+  "notes": "tm_listSearchTerms (lines 38-56) copied byte-identical. Its %tm_query dependency is mocked with a local caller returning sample SEARCH_KEYWORD_TERM rows, filtered by the mock itself when the assembled SQL string contains the category clause -- so both call shapes (search only, and search+category) exercise the macro's real conditional WHERE-clause assembly (the %sysevalf(%superq(category)=,boolean) branch) and visibly return different row counts."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_dataset_size",
+  "source_file": "tranSMARTSASConnector.sas",
+  "source_blob_sha": "e1a507ae3ca0711274c9516d3afc2a1ce563b144",
+  "source_commit": "5ee66580a1b90615b4a1ee744ec7e4c1d400999a",
+  "notes": "tm_dataSetSize (lines 854-860) copied byte-identical -- pure utility macro with no external dependency. Caller exercises both the populated-dataset path (5-row mock gene list) and the zero-row path used to short-circuit tm_getClinicalMutationData when a study/gene filter list comes back empty."
+}
